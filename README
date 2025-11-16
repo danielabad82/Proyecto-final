@@ -162,3 +162,12 @@ Para usarlo: **Power BI → Vista → Temas → Importar tema personalizado**.
 ### Exportación del dashboard
 Se exportó una imagen del dashboard para incluir en el informe y en este README.  
 (jupyters/Pantallazo_dashboard.jpg)
+
+
+## Archivos grandes y Git LFS
+Este proyecto utiliza **Git LFS (Large File Storage)** para gestionar archivos grandes (Excel y ZIP).
+
+### Cómo clonar el repositorio correctamente
+1. Instala Git LFS:
+   ```bash
+   git lfs install
